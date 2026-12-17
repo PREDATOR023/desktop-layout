@@ -1,0 +1,4 @@
+C:/Users/ataka/Downloads/cs2 project/build-preview/CMakeFiles/cs2_ui_preview.dir
+C:/Users/ataka/Downloads/cs2 project/build-preview/CMakeFiles/test.dir
+C:/Users/ataka/Downloads/cs2 project/build-preview/CMakeFiles/edit_cache.dir
+C:/Users/ataka/Downloads/cs2 project/build-preview/CMakeFiles/rebuild_cache.dir

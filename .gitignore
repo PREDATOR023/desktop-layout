@@ -1,6 +1,3 @@
-build/
-build-preview/
-
 .vs/
 .vscode/
 *.user

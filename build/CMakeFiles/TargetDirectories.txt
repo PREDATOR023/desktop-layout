@@ -1,0 +1,10 @@
+C:/Users/ataka/Downloads/cs2 project/build/CMakeFiles/imgui_dx11.dir
+C:/Users/ataka/Downloads/cs2 project/build/CMakeFiles/cs2_core.dir
+C:/Users/ataka/Downloads/cs2 project/build/CMakeFiles/cs2_overlay.dir
+C:/Users/ataka/Downloads/cs2 project/build/CMakeFiles/cs2_core_tests.dir
+C:/Users/ataka/Downloads/cs2 project/build/CMakeFiles/test.dir
+C:/Users/ataka/Downloads/cs2 project/build/CMakeFiles/edit_cache.dir
+C:/Users/ataka/Downloads/cs2 project/build/CMakeFiles/rebuild_cache.dir
+C:/Users/ataka/Downloads/cs2 project/build/_deps/nlohmann_json-build/CMakeFiles/test.dir
+C:/Users/ataka/Downloads/cs2 project/build/_deps/nlohmann_json-build/CMakeFiles/edit_cache.dir
+C:/Users/ataka/Downloads/cs2 project/build/_deps/nlohmann_json-build/CMakeFiles/rebuild_cache.dir

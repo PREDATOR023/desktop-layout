@@ -1,0 +1,10 @@
+# ninja log v7
+83	4369	8192133462449029	CMakeFiles/cs2_ui_preview.dir/C_/Users/ataka/Downloads/cs2_project/src/ui/dx11_renderer.cpp.obj	fc0a6723443db63a
+72	4918	8192133462334868	CMakeFiles/cs2_ui_preview.dir/main.cpp.obj	ea32c24076976001
+105	8316	8192133462677645	CMakeFiles/cs2_ui_preview.dir/C_/Users/ataka/Downloads/cs2_project/build/_deps/imgui-src/imgui_draw.cpp.obj	6a6affe81b8fca4b
+4377	9129	8192133505390537	CMakeFiles/cs2_ui_preview.dir/C_/Users/ataka/Downloads/cs2_project/build/_deps/imgui-src/imgui_tables.cpp.obj	93f4d43d53e572bc
+8316	11815	8192133544785158	CMakeFiles/cs2_ui_preview.dir/C_/Users/ataka/Downloads/cs2_project/build/_deps/imgui-src/backends/imgui_impl_win32.cpp.obj	3d441acfe6116873
+9130	12357	8192133552923403	CMakeFiles/cs2_ui_preview.dir/C_/Users/ataka/Downloads/cs2_project/build/_deps/imgui-src/backends/imgui_impl_dx11.cpp.obj	1ea5b3f3ac3db327
+4920	14070	8192133510832859	CMakeFiles/cs2_ui_preview.dir/C_/Users/ataka/Downloads/cs2_project/build/_deps/imgui-src/imgui_widgets.cpp.obj	e8819abf21e13762
+94	14833	8192133462558570	CMakeFiles/cs2_ui_preview.dir/C_/Users/ataka/Downloads/cs2_project/build/_deps/imgui-src/imgui.cpp.obj	dccc2332840192f7
+14834	15489	8192133609956097	cs2_ui_preview.exe	e9367282f8334e43

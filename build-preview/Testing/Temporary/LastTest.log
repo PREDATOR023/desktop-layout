@@ -1,0 +1,48 @@
+Start testing: Dec 17 15:22 Türkiye Standart Saati
+----------------------------------------------------------
+1/1 Testing: preview_startup_and_resize
+1/1 Test: preview_startup_and_resize
+Command: "C:/Users/ataka/Downloads/cs2 project/build-preview/cs2_ui_preview.exe" "--smoke-test"
+Directory: C:/Users/ataka/Downloads/cs2 project/build-preview
+"preview_startup_and_resize" start time: Dec 17 15:22 Türkiye Standart Saati
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.54 sec
+----------------------------------------------------------
+Test Passed.
+"preview_startup_and_resize" end time: Dec 17 15:22 Türkiye Standart Saati
+"preview_startup_and_resize" time elapsed: 00:00:00
+----------------------------------------------------------
+
+1/1 Testing: preview_startup_and_resize
+1/1 Test: preview_startup_and_resize
+Command: "C:/Users/ataka/Downloads/cs2 project/build-preview/cs2_ui_preview.exe" "--smoke-test"
+Directory: C:/Users/ataka/Downloads/cs2 project/build-preview
+"preview_startup_and_resize" start time: Dec 17 15:22 Türkiye Standart Saati
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.42 sec
+----------------------------------------------------------
+Test Passed.
+"preview_startup_and_resize" end time: Dec 17 15:22 Türkiye Standart Saati
+"preview_startup_and_resize" time elapsed: 00:00:00
+----------------------------------------------------------
+
+1/1 Testing: preview_startup_and_resize
+1/1 Test: preview_startup_and_resize
+Command: "C:/Users/ataka/Downloads/cs2 project/build-preview/cs2_ui_preview.exe" "--smoke-test"
+Directory: C:/Users/ataka/Downloads/cs2 project/build-preview
+"preview_startup_and_resize" start time: Dec 17 15:22 Türkiye Standart Saati
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.44 sec
+----------------------------------------------------------
+Test Passed.
+"preview_startup_and_resize" end time: Dec 17 15:22 Türkiye Standart Saati
+"preview_startup_and_resize" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 17 15:22 Türkiye Standart Saati
