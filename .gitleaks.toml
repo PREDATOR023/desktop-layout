@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "ImGui key names trip the generic API key rule"
+regexes = ['''ImGuiKey_[A-Za-z0-9]+''']
