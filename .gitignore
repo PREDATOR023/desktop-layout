@@ -1,0 +1,9 @@
+build/
+build-preview/
+
+.vs/
+.vscode/
+*.user
+
+Thumbs.db
+Desktop.ini

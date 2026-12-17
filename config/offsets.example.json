@@ -1,0 +1,17 @@
+{
+  "client.dll": {
+    "dwEntityList": 37439176,
+    "dwLocalPlayerController": 39019264,
+    "dwLocalPlayerPawn": null,
+    "dwViewMatrix": 39207888,
+    "dwCSGOInput": 39273824,
+    "dwViewAngles": 39275496,
+    "dwGlobalVars": 35826384,
+    "dwPlantedC4": null
+  },
+  "engine2.dll": {
+    "dwBuildNumber": 7023896,
+    "dwWindowWidth": 10175184,
+    "dwWindowHeight": 10175188
+  }
+}
